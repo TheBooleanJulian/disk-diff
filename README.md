@@ -39,7 +39,9 @@ DiskDiff is a single-file Tkinter desktop app for comparing two directory trees 
 
 ## Screenshots
 
-_Screenshots coming soon._
+Shown with demo folders.
+
+![Finished scan listing files missing from the destination, with totals and copy actions](docs/screenshots/scan-results.png)
 
 ## Quick Start
 
