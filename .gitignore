@@ -4,3 +4,5 @@ __pycache__/
 *.db
 node_modules/
 .venv/
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
